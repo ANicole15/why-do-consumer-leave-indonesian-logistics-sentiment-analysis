@@ -40,8 +40,8 @@ sentiment by logistics dimension**, not independent aspect-level sentiment.
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/shopee-logistics-review-analysis.git
-cd shopee-logistics-review-analysis
+git clone https://github.com/ANicole15/why-do-consumer-leave-indonesian-logistics-sentiment-analysis.git
+cd why-do-consumer-leave-indonesian-logistics-sentiment-analysis
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -50,8 +50,8 @@ pip install -r requirements.txt
 For Google Colab:
 
 ```python
-!git clone https://github.com/YOUR-GITHUB-USERNAME/shopee-logistics-review-analysis.git
-%cd shopee-logistics-review-analysis
+!git clone https://github.com/ANicole15/why-do-consumer-leave-indonesian-logistics-sentiment-analysis.git
+%cd why-do-consumer-leave-indonesian-logistics-sentiment-analysis
 !pip install -r requirements.txt
 ```
 

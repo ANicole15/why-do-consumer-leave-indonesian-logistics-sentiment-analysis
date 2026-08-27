@@ -1,16 +1,14 @@
 # Publish this repository to GitHub
 
-1. In GitHub, create a new empty repository named
-   `shopee-logistics-review-analysis`. Do not add a README, `.gitignore`, or
-   licence on the GitHub website because this local package already contains
-   them.
+1. The GitHub repository for this project is
+   `why-do-consumer-leave-indonesian-logistics-sentiment-analysis`.
 2. Open a terminal in this folder and run:
 
 ```bash
 git add .
 git commit -m "Add reproducibility materials for logistics review analysis"
 git branch -M main
-git remote add origin https://github.com/YOUR-GITHUB-USERNAME/shopee-logistics-review-analysis.git
+git remote add origin https://github.com/ANicole15/why-do-consumer-leave-indonesian-logistics-sentiment-analysis.git
 git push -u origin main
 ```
 
@@ -19,7 +17,7 @@ git push -u origin main
 4. Replace the paper placeholder with the final URL:
 
 ```text
-https://github.com/YOUR-GITHUB-USERNAME/shopee-logistics-review-analysis
+https://github.com/ANicole15/why-do-consumer-leave-indonesian-logistics-sentiment-analysis
 ```
 
 5. Before publishing, inspect the **Files changed** page in GitHub. Do not
