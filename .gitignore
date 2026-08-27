@@ -1,0 +1,19 @@
+# Research data and derived outputs are not public by default.
+data/*
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+
+# Python and notebook artefacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+
+# Do not commit spreadsheets, archives, or generated review files.
+*.xlsx
+*.xls
+*.csv
+*.zip

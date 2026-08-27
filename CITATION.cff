@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite the associated manuscript."
+title: "Reproducibility materials for logistics review analysis and platform switching research"
+authors:
+  - family-names: Sanjaya
+    given-names: Averina Nicole
+  - family-names: Calista
+    given-names: Helen
+  - family-names: Margiono
+    given-names: Ari
+date-released: 2026-08-27
+license: "MIT"
