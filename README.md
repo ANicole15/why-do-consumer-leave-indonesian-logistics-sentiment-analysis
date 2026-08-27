@@ -31,6 +31,8 @@ sentiment by logistics dimension**, not independent aspect-level sentiment.
 │   └── validation.py
 ├── data/                         # Local, excluded from Git
 ├── outputs/                      # Generated locally, excluded from Git
+├── results/                      # Non-identifying aggregate study results
+│   └── sentiment_validation_summary.md
 ├── docs/CODE_AVAILABILITY.md
 ├── docs/PUBLISH_TO_GITHUB.md
 ├── requirements.txt
@@ -68,6 +70,14 @@ python run_pipeline.py \
 
 The final sentiment outputs are written to
 `outputs/run_YYYYMMDD/03_sentiment_analysis/`.
+
+## Reported aggregate results
+
+The repository does not publish raw reviews, review-level predictions, or the
+human-annotation workbook. These files may contain platform-derived text and
+user identifiers. Non-identifying aggregate results from the manual sentiment
+validation and error analysis are reported in
+[`results/sentiment_validation_summary.md`](results/sentiment_validation_summary.md).
 
 ## Validation
 
