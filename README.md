@@ -118,10 +118,3 @@ Raw reviews, usernames, human annotations, and generated model outputs are not
 included in the public repository. This keeps the public release limited to
 code, versioned dictionaries, and execution instructions. See
 [`data/README.md`](data/README.md) for the local-data requirements.
-
-## Before public release
-
-- Confirm the generative-AI model/version and access date reported in the manuscript.
-- Verify the final domain-dictionary count (122) and target-dictionary count (106).
-- Do not upload raw reviews, usernames, human annotations, or private survey data.
-- Create a GitHub release and record the release tag or commit hash in the manuscript.
